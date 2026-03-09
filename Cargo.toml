@@ -1,0 +1,36 @@
+[package]
+name = "steelworks-omega"
+version = "1.2.0"
+edition = "2021"
+authors = ["Turbo", "Gemini CLI"]
+description = "Elite memory morphing and telemetry system"
+
+[dependencies]
+parking_lot = "0.12"
+crossbeam-channel = "0.5"
+rand = "0.8"
+tokio = { version = "1", features = ["full"] }
+
+[[bin]]
+name = "morpher-tui"
+path = "src/morpher_tui.rs"
+
+[[bin]]
+name = "ring-bench"
+path = "src/ring_viz_bench.rs"
+
+[[bin]]
+name = "hyperdrive-payload"
+path = "src/HYPERDRIVE_PAYLOAD.rs"
+
+[[bin]]
+name = "vulkan-semaphores"
+path = "src/VULKAN_TIMELINE_SEMAPHORES.rs"
+
+# [lib]
+# name = "live_memory_morpher"
+# path = "src/LiveMemoryMorpher.rs"
+
+[[bin]]
+name = "ultimate-answer"
+path = "src/project_42.rs"

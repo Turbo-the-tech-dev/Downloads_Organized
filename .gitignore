@@ -1,0 +1,10 @@
+target/
+bin/
+*.mht
+*.docx
+*.pdf
+Data/
+Config/
+Other/
+PDFs/
+*.docx
