@@ -10,6 +10,14 @@ parking_lot = "0.12"
 crossbeam-channel = "0.5"
 rand = "0.8"
 tokio = { version = "1", features = ["full"] }
+tonic = "0.12"
+prost = "0.13"
+futures-core = "0.3"
+tokio-stream = "0.1"
+async-stream = "0.3"
+
+[build-dependencies]
+tonic-build = "0.12"
 
 [[bin]]
 name = "morpher-tui"
@@ -27,10 +35,14 @@ path = "src/HYPERDRIVE_PAYLOAD.rs"
 name = "vulkan-semaphores"
 path = "src/VULKAN_TIMELINE_SEMAPHORES.rs"
 
-# [lib]
-# name = "live_memory_morpher"
-# path = "src/LiveMemoryMorpher.rs"
-
 [[bin]]
 name = "ultimate-answer"
 path = "src/project_42.rs"
+
+[[bin]]
+name = "telemetry-server"
+path = "src/telemetry_server.rs"
+
+[[bin]]
+name = "telemetry-client"
+path = "src/telemetry_client.rs"

@@ -1,0 +1,19 @@
+syntax = "proto3";
+
+package telemetry;
+
+service Telemetry {
+  rpc StreamMetrics (MetricRequest) returns (stream MemoryShapeResponse);
+}
+
+message MetricRequest {
+  string client_id = 1;
+}
+
+message MemoryShapeResponse {
+  uint64 size = 1;
+  uint64 align = 2;
+  uint64 freq = 3;
+  bool hot = 4;
+  uint64 timestamp = 5;
+}
